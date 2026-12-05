@@ -3,35 +3,35 @@
     <channel>
         <title>Tavyn</title>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Sat, 05 Dec 2026 09:30:46 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn-1.5.1-8.zip" length="3312639" type="application/octet-stream" sparkle:edSignature="PzHoxZJDNNxqTRRY+/rRHw7EMsmdOhqpl7DNG11u+9p60ptcm1u9E8Qni0VgKAuzwWnWoHuBAZRlJJIxVcBvBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn8-7.delta" sparkle:deltaFrom="7" length="47890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1qSB4LPhA1a6/C00cS3HGa/DI67ygcmGFsuXa5eleHUqCKy4s2ocRKoIFYIhb/14Xcq2n0veH4XLz6MB5dGDA=="/>
+                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn8-6.delta" sparkle:deltaFrom="6" length="105770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k/KEcmd/U0oZgSfC/JIOs/7pW1uT1XASAqo14FOp+qz/GqPiG1sRgOtXATo6jGwlXqj56Mt2Kkt+YTaMdStrCA=="/>
+                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn8-5.delta" sparkle:deltaFrom="5" length="118814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="az7/7JjuXkTTVNer/va031qTj6JtG2l/YNJB4HT2Syy6no5URxQFlmCqOT1yLZHfpituHecvSTPqdw8oODdnAg=="/>
+                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn8-4.delta" sparkle:deltaFrom="4" length="121802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4WEbO/W8bPMYfCZp7nLhli3dgpT3jUedCpBvLbge/cC4zgROv646Gl7ojm9hWdCnezoKtojc84IYu6meOu8aDg=="/>
+                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn8-3.delta" sparkle:deltaFrom="3" length="183130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JcWgJ66AgmUYRM62ZW0nDRH7r3o6mhjF0w9qSPEP2qra+1QIir1YgEBZnYZd8cNgpUqHIhvwGoab0t9XIKtiAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.5</title>
-            <pubDate>Sat, 05 Dec 2026 09:20:46 +0100</pubDate>
+            <pubDate>Sat, 05 Dec 2026 09:30:46 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn-1.5-7.zip" length="3311751" type="application/octet-stream" sparkle:edSignature="PZuPnbrTxG4en4E4gpeECwR0QVO1T4e3hg4HB3qfXB6Y5kNSER3BwzvsUBF62HKKH0PIXSLT2zI5w8FKA8baBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn7-6.delta" sparkle:deltaFrom="6" length="103998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IFeKuoFGvFEbEImcAdta3yFIuu308P2fG7FnyV/NaQVWKhapUgb+2wZLBubsPxISDa1qWGHRJYbrzMgbCj4DCg=="/>
-                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn7-5.delta" sparkle:deltaFrom="5" length="118942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7hqYfixgBvBv2N8L+C7US8ZclYkzA7vu6O6C3c6mxs1qS5KG1kO/q0sQIc6RSS5AVgbp07eAr7e+toUyuhSqCg=="/>
-                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn7-4.delta" sparkle:deltaFrom="4" length="118730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jJ7kdjLOUgkK12dp7U42lwVBkWDjipDVtxoD1C92W+gEB7Xl8sNm7yOpXlbRdeeLaNt7k1+REYy4yYrv9G37CA=="/>
-                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn7-3.delta" sparkle:deltaFrom="3" length="181594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Quv8rYjpt2xUNDTRkdIefpdB98iYUMCrOoFgpvcXRQuo8VeqHr2auAV1/aDIgLa9AmOqsSYBkxYlTZi/MdyqAg=="/>
-                <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn7-1.delta" sparkle:deltaFrom="1" length="182294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xCmF8Kdh8aMrhUFCDfdkAbXVWO6elCPkDG5A160sTuXSRBNF0tbrFwjcLmh6yjGMDnI3JPJi8r4/DdmblLiJDQ=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>1.4</title>
-            <pubDate>Sat, 05 Dec 2026 09:20:46 +0100</pubDate>
+            <pubDate>Sat, 05 Dec 2026 09:30:46 +0100</pubDate>
             <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn-1.4-6.zip" length="3298945" type="application/octet-stream" sparkle:edSignature="P4v71eCVSkk4+VA6yWuBfNsS19sV2RtkOSzJUgsAwFpkOmw9jMdLaRF92HvGdi6uoVZeStiQhCIYYuyySjyOAg=="/>
-        </item>
-        <item>
-            <title>1.3</title>
-            <pubDate>Sat, 05 Dec 2026 09:20:46 +0100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://www.sandagerdi.com/Tavyn-Releases/Tavyn-1.3-5.zip" length="3289147" type="application/octet-stream" sparkle:edSignature="gcfmCE8LP6A0N04i02L+UIT3Cm+TTSs4FOK5VXvZJzeAjbhBt84rbJXl6wvLEsE6OPqN6ZAWWhIPKf2fVANjAg=="/>
         </item>
     </channel>
 </rss>
